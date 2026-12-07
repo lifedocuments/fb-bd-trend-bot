@@ -19,8 +19,24 @@ async function output(vals) {
   console.log('[check-slot] ' + lines.trim().replace(/\n/g, ', '));
 }
 
+// A run started by cron-job.org passes the cron line as the "cron" input, so it
+// follows today's plan exactly like an on-time GitHub schedule.
+const INPUT_CRON = String(process.env.INPUT_CRON || '').trim();
+const SCHEDULE = INPUT_CRON || process.env.EVENT_SCHEDULE;
+const MAX_LATE_MIN = Number(process.env.MAX_LATE_MINUTES || 150);
+
+// Minutes between a GitHub cron time and when the run really started.
+function lateMinutes(cron, now = new Date()) {
+  const m = String(cron || '').trim().match(/^(\d+)\s+(\d+)\s/);
+  if (!m) return 0;
+  const due = new Date(now);
+  due.setUTCHours(Number(m[2]), Number(m[1]), 0, 0);
+  if (due > now) due.setUTCDate(due.getUTCDate() - 1);
+  return Math.floor((now - due) / 60000);
+}
+
 async function main() {
-  const event = process.env.EVENT_NAME || 'workflow_dispatch';
+  const event = INPUT_CRON ? 'schedule' : (process.env.EVENT_NAME || 'workflow_dispatch');
   const reelsOn = on(process.env.REELS, true);
   if (event !== 'schedule') {
     // Manual run: always post now; Reel only if the "reel" box was ticked.
@@ -32,8 +48,16 @@ async function main() {
     await output({ post: false, reel: false, slot: '' });
     return;
   }
-  const slot = slotFromCron(process.env.EVENT_SCHEDULE);
+  const slot = slotFromCron(SCHEDULE);
   if (!slot) { await output({ post: false, reel: false, slot: '' }); return; }
+  if (!INPUT_CRON) {
+    const late = lateMinutes(SCHEDULE);
+    if (late > MAX_LATE_MIN) {
+      console.log(`[check-slot] GitHub started the ${slot}:00 run ${Math.floor(late / 60)}h ${late % 60}m late. Not posting at the wrong time.`);
+      await output({ post: false, reel: false, slot: '' });
+      return;
+    }
+  }
 
   const today = dhakaDate();
   let plan = await loadSchedule();
@@ -64,7 +88,7 @@ async function main() {
 main().catch(async (err) => {
   // Never block posting because of the planner: fall back to fixed times.
   console.warn('[check-slot] Planner failed, using fixed times:', err.message);
-  const slot = slotFromCron(process.env.EVENT_SCHEDULE);
-  const post = process.env.EVENT_NAME !== 'schedule' || [9, 14, 21].includes(slot);
+  const slot = slotFromCron(SCHEDULE);
+  const post = (process.env.EVENT_NAME !== 'schedule' && !INPUT_CRON) || [9, 14, 21].includes(slot);
   await output({ post, reel: false, slot: slot || '' });
 });
