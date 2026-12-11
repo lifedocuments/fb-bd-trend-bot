@@ -2221,5 +2221,26 @@
     "slot": 14,
     "headline": "মজাদার ডিম ভুনা রান্নার রেসিপি",
     "recipe": "dim-bhuna"
+  },
+  {
+    "title": "বাংলাদেশ সেনাবাহিনী",
+    "skippedAt": "2026-12-11T15:02:28.970Z",
+    "skipped": true,
+    "reason": "The topic involves religious and political controversies related to the army, which violates neutrality and safety guidelines regarding politically and religiously sensitive issues."
+  },
+  {
+    "title": "গৌরী খান",
+    "skippedAt": "2026-12-11T15:02:35.463Z",
+    "skipped": true,
+    "reason": "celebrities private life or business scandal"
+  },
+  {
+    "title": "সংবাদ",
+    "postedAt": "2026-12-11T15:02:47.157Z",
+    "format": "photo",
+    "category": "news",
+    "postId": "104979441905402_1223860023486788",
+    "slot": 21,
+    "headline": "চট্টগ্রামে প্রধানমন্ত্রীর সফর ঘিরে ব্যাপক প্রস্তুতি ও জনসভার আয়োজন"
   }
 ]
