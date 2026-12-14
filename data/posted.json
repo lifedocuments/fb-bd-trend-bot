@@ -2330,5 +2330,26 @@
     "slot": 14,
     "headline": "দোলনা থেকে হযরত ঈসা আ.-এর কথা বলার ঐতিহাসিক ঘটনা",
     "story": "isa-cradle"
+  },
+  {
+    "title": "ভারতীয় পাসপোর্ট",
+    "skippedAt": "2026-12-14T15:00:57.325Z",
+    "skipped": true,
+    "reason": "The topic involves political figures and sensitive political news, which falls under the restriction for political content and controversy."
+  },
+  {
+    "title": "মুহিব্বুল্লাহ বাবুনগরী",
+    "skippedAt": "2026-12-14T15:01:04.308Z",
+    "skipped": true,
+    "reason": "The topic is about a religious figure's illness and hospitalization, which touches upon sensitive religious matters and does not suit a family-friendly lifestyle/shopping business page according to the rules."
+  },
+  {
+    "title": "chatgpt 6.3 astra",
+    "postedAt": "2026-12-14T15:01:45.797Z",
+    "format": "photo",
+    "category": "tech",
+    "postId": "104979441905402_1227147659824691",
+    "slot": 21,
+    "headline": "প্রযুক্তির দুনিয়ায় আসছে ওপেনএআইয়ের নতুন মডেল"
   }
 ]
