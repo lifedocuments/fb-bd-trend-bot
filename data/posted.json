@@ -2534,5 +2534,32 @@
     "postId": "104979441905402_1232983369241120",
     "slot": 14,
     "headline": "বাড়ি ভাড়া নিয়ে এনবিআরের নতুন নির্দেশনা জারি"
+  },
+  {
+    "title": "andy burnham",
+    "skippedAt": "2026-12-20T15:00:56.562Z",
+    "skipped": true,
+    "reason": "The topic is about UK politics and government plans regarding the House of Lords, which has no direct connection to everyday life, interests, or culture in Bangladesh and does not suit a Bangladeshi lifestyle brand page."
+  },
+  {
+    "title": "মহাপরিচালক",
+    "skippedAt": "2026-12-20T15:00:58.378Z",
+    "skipped": true,
+    "reason": "Administrative and institutional changes in the Anti-Corruption Commission fall under government and official affairs which require strict neutrality, but since it involves bureaucratic reshuffling without direct everyday consumer impact or general engagement value for a retail page, it is best skipped."
+  },
+  {
+    "title": "থাইল্যান্ড",
+    "skippedAt": "2026-12-20T15:01:19.930Z",
+    "skipped": true,
+    "reason": "The topic involves human trafficking, illegal migration, and rescue operations from a remote island, which falls under crime and distress/disaster-related themes."
+  },
+  {
+    "title": "প্রধান শিক্ষক",
+    "postedAt": "2026-12-20T15:01:25.863Z",
+    "format": "photo",
+    "category": "news",
+    "postId": "104979441905402_1233304762542314",
+    "slot": 21,
+    "headline": "আপনার স্কুলের প্রধান শিক্ষক কেমন ছিলেন?"
   }
 ]
