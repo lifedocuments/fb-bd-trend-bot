@@ -2615,5 +2615,32 @@
     "slot": 14,
     "headline": "শীতের সুস্বাদু ভাপা পিঠা রেসিপি",
     "recipe": "bhapa-pitha"
+  },
+  {
+    "title": "lauren boebert",
+    "skippedAt": "2026-12-22T15:01:38.242Z",
+    "skipped": true,
+    "reason": "Foreign political news involving a specific politician's resignation, which does not relate to the daily life, interests, or culture of people in Bangladesh."
+  },
+  {
+    "title": "সরকার",
+    "skippedAt": "2026-12-22T15:01:39.799Z",
+    "skipped": true,
+    "reason": "The topic involves political parties and sensitive political news, which falls under the restriction for political unrest, disputes, and non-neutral political content."
+  },
+  {
+    "title": "catherine pollard",
+    "skippedAt": "2026-12-22T15:02:07.918Z",
+    "skipped": true,
+    "reason": "UN leadership selection is an international governance/political process that does not have a direct, everyday connection to the local lifestyle, shopping, or entertainment interests of our Facebook audience."
+  },
+  {
+    "title": "সন্তান",
+    "postedAt": "2026-12-22T15:02:39.369Z",
+    "format": "photo",
+    "category": "lifestyle",
+    "postId": "104979441905402_1235325602340230",
+    "slot": 21,
+    "headline": "যুক্তরাষ্ট্রে সন্তান লালন-পালনের জন্য মিলবে বিশেষ ভাতা"
   }
 ]
