@@ -2804,5 +2804,38 @@
     "postId": "104979441905402_1240326861840104",
     "slot": 14,
     "headline": "আসছে দার-ই-নাজাত নাটকের শেষ পর্ব ও সারপ্রাইজ গিফট"
+  },
+  {
+    "title": "শেখ হাসিনা কি বাংলাদেশে আসছে",
+    "skippedAt": "2026-12-27T15:00:58.014Z",
+    "skipped": true,
+    "reason": "The topic involves political figures and controversies regarding extradition and political stance, which falls under political unrest/dispute and violates neutrality and safety rules."
+  },
+  {
+    "title": "কিং",
+    "skippedAt": "2026-12-27T15:00:58.573Z",
+    "skipped": true,
+    "reason": "The topic involves legal disputes, controversies, and political figures regarding a movie scene, which falls under restricted categories."
+  },
+  {
+    "title": "জাহাঙ্গীর কবির নানক",
+    "skippedAt": "2026-12-27T15:00:59.224Z",
+    "skipped": true,
+    "reason": "The topic involves political figures, clashes, and political disputes which fall under prohibited categories."
+  },
+  {
+    "title": "নাহিদ ইসলাম",
+    "skippedAt": "2026-12-27T15:00:59.863Z",
+    "skipped": true,
+    "reason": "The topic involves political statements and political unrest/government relations, which falls under the restricted political content guidelines requiring strict neutrality or skipping."
+  },
+  {
+    "title": "রমজান",
+    "postedAt": "2026-12-27T15:01:04.656Z",
+    "format": "photo",
+    "category": "news",
+    "postId": "104979441905402_1240649361807854",
+    "slot": 21,
+    "headline": "রমজানে সরকারি অফিসের সময়সূচি মন্ত্রিসভায় অনুমোদন"
   }
 ]
