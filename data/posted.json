@@ -2847,5 +2847,20 @@
     "slot": 9,
     "headline": "হযরত মুসা (আ.) ও সাগর ভাগ হওয়ার ঐতিহাসিক ঘটনা",
     "story": "musa-sea"
+  },
+  {
+    "title": "cuba",
+    "skippedAt": "2026-12-28T08:00:41.920Z",
+    "skipped": true,
+    "reason": "The topic is about a military strike, war, or armed conflict, which falls under the prohibited skip conditions."
+  },
+  {
+    "title": "পেট্রোপোল",
+    "postedAt": "2026-12-28T08:00:47.336Z",
+    "format": "photo",
+    "category": "news",
+    "postId": "104979441905402_1241333171739473",
+    "slot": 14,
+    "headline": "পেট্রাপোল বন্দর দিয়ে যাতায়াত নিয়ে আপনার অভিজ্ঞতা কেমন?"
   }
 ]
