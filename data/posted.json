@@ -2862,5 +2862,26 @@
     "postId": "104979441905402_1241333171739473",
     "slot": 14,
     "headline": "পেট্রাপোল বন্দর দিয়ে যাতায়াত নিয়ে আপনার অভিজ্ঞতা কেমন?"
+  },
+  {
+    "title": "জাতীয় সংসদ",
+    "skippedAt": "2026-12-28T15:01:13.883Z",
+    "skipped": true,
+    "reason": "The topic involves political figures and governance news that touches upon sensitive political dynamics, making it difficult to maintain the required strict neutrality under our policy guidelines."
+  },
+  {
+    "title": "জাতীয় সংসদের স্পিকার",
+    "skippedAt": "2026-12-28T15:02:00.230Z",
+    "skipped": true,
+    "reason": "The topic involves political statements and controversies regarding political leaders and parties, which violates the strict neutrality and sensitivity guidelines for political content."
+  },
+  {
+    "title": "বিতর্ক ছাপিয়ে বক্স অফিসে শাহরুখের ‘কিং’ সিনেমার রাজত্ব",
+    "postedAt": "2026-12-28T15:02:06.396Z",
+    "format": "photo",
+    "category": "entertainment",
+    "postId": "104979441905402_1241668008372656",
+    "slot": 21,
+    "headline": "বক্স অফিসে শাহরুখের কিং সিনেমার রাজত্ব"
   }
 ]
