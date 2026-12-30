@@ -2949,5 +2949,26 @@
     "postId": "104979441905402_1243369661535824",
     "slot": 14,
     "headline": "আগামীকাল প্রকাশিত হচ্ছে এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফল"
+  },
+  {
+    "title": "হোটেল",
+    "skippedAt": "2026-12-30T15:03:09.071Z",
+    "skipped": true,
+    "reason": "The topic involves political protests, clashes, accusations against political figures, and politically motivated actions, which violates the strict neutrality and safety guidelines for political content."
+  },
+  {
+    "title": "বন্ধ",
+    "skippedAt": "2026-12-30T15:03:30.256Z",
+    "skipped": true,
+    "reason": "The topic involves political unrest, clashes, and a banned political party, which falls under the skip criteria."
+  },
+  {
+    "title": "imdb",
+    "postedAt": "2026-12-30T15:03:35.713Z",
+    "format": "photo",
+    "category": "showbiz",
+    "postId": "104979441905402_1243708208168636",
+    "slot": 21,
+    "headline": "ফ্রি স্ট্রিমিংয়ে ড্যানিয়েল ক্রেগ ও টম হার্ডির ক্রাইম থ্রিলার"
   }
 ]
