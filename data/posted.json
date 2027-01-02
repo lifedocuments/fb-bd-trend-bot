@@ -3037,5 +3037,26 @@
     "slot": 9,
     "headline": "হযরত সুলাইমান আ ও সাবার রানীর ঐতিহাসিক ঘটনা",
     "story": "sulaiman-sheba"
+  },
+  {
+    "title": "মন্ত্রী",
+    "skippedAt": "2027-01-02T08:00:57.130Z",
+    "skipped": true,
+    "reason": "The topic involves political figures and diplomatic relations, which falls under politics and government news requiring strict neutrality or skipping to ensure adherence to safety and family-friendly guidelines."
+  },
+  {
+    "title": "bsf",
+    "skippedAt": "2027-01-02T08:00:57.898Z",
+    "skipped": true,
+    "reason": "The topic involves border incursions and military detentions which falls under security and border tension issues, making it unsuitable for a family-friendly retail Page."
+  },
+  {
+    "title": "দুর্নীতি দমন কমিশন",
+    "postedAt": "2027-01-02T08:01:03.677Z",
+    "format": "photo",
+    "category": "news",
+    "postId": "104979441905402_1246700357869421",
+    "slot": 14,
+    "headline": "দুর্নীতি দমন কমিশনে নতুন নিয়োগ বিজ্ঞপ্তি প্রকাশ"
   }
 ]
